@@ -10,18 +10,21 @@
         
         <!-- Desktop Menu -->
         <div class="hidden md:flex space-x-10 items-center">
-          <a href="#overview" class="hover:text-white transition-colors cursor-pointer">Overview</a>
-          <a href="#features" class="hover:text-white transition-colors cursor-pointer">Purrformance</a>
-          <a href="#design" class="hover:text-white transition-colors cursor-pointer">Design</a>
-          <a href="#specs" class="hover:text-white transition-colors cursor-pointer">Tech Specs</a>
+          <a href="#overview" class="hover:text-white transition-colors cursor-pointer">{{ t('nav.overview') }}</a>
+          <a href="#features" class="hover:text-white transition-colors cursor-pointer">{{ t('nav.features') }}</a>
+          <a href="#design" class="hover:text-white transition-colors cursor-pointer">{{ t('nav.design') }}</a>
+          <a href="#specs" class="hover:text-white transition-colors cursor-pointer">{{ t('nav.specs') }}</a>
         </div>
 
         <!-- Actions -->
         <div class="flex items-center gap-5">
+          <button @click="toggleLang" class="text-xs font-medium hover:text-white transition-colors">
+            {{ locale === 'zh' ? 'En' : '中' }}
+          </button>
           <a href="#" class="hover:text-white transition-colors"><Search :size="14" /></a>
           <a href="#" class="hover:text-white transition-colors"><ShoppingBag :size="14" /></a>
           <button class="bg-white text-black hover:bg-gray-200 text-xs px-3 py-1 rounded-full font-medium transition-colors">
-            Buy
+            {{ t('nav.buy') }}
           </button>
         </div>
       </div>
@@ -31,4 +34,11 @@
 
 <script setup>
 import { Cat, Search, ShoppingBag } from 'lucide-vue-next';
+import { useI18n } from 'vue-i18n';
+
+const { t, locale } = useI18n();
+
+const toggleLang = () => {
+  locale.value = locale.value === 'zh' ? 'en' : 'zh';
+};
 </script>

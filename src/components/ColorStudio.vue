@@ -5,8 +5,8 @@
         
         <!-- Text & Controls -->
         <div class="w-full lg:w-1/3 z-10">
-          <h2 class="text-5xl font-semibold mb-6 text-gray-900">Finish.</h2>
-          <p class="text-xl text-gray-500 mb-12">Designed to match your sofa. Until they scratch it.</p>
+          <h2 class="text-5xl font-semibold mb-6 text-gray-900">{{ t('colors.header') }}</h2>
+          <p class="text-xl text-gray-500 mb-12">{{ t('colors.subhead') }}</p>
           
           <div class="space-y-8">
             <div class="flex space-x-4">
@@ -51,36 +51,38 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue';
+import { ref, computed } from 'vue';
+import { useI18n } from 'vue-i18n';
 
+const { t } = useI18n();
 const selectedColor = ref(0);
 
-const colors = [
+const colors = computed(() => [
   {
-    name: 'Natural Titanium (Orange)',
+    name: t('colors.natural.name'),
     hex: '#e0a060',
-    desc: 'Chaotic energy. One brain cell shared among all units.',
+    desc: t('colors.natural.desc'),
     image: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1200&auto=format&fit=crop'
   },
   {
-    name: 'Space Black (Void)',
+    name: t('colors.black.name'),
     hex: '#1a1a1a',
-    desc: 'Absorbs light and food. Hard to find in the dark.',
+    desc: t('colors.black.desc'),
     image: 'https://images.unsplash.com/photo-1543852786-1cf6624b9987?q=80&w=1200&auto=format&fit=crop'
   },
   {
-    name: 'Silver (Cloud)',
+    name: t('colors.silver.name'),
     hex: '#f0f0f0',
-    desc: 'Elegant. Sheds visibly on black clothes.',
-    image: 'https://images.unsplash.com/photo-1513245543132-31f507417b26?q=80&w=1200&auto=format&fit=crop' // Actually Tabby but looks premium
+    desc: t('colors.silver.desc'),
+    image: 'https://images.unsplash.com/photo-1513245543132-31f507417b26?q=80&w=1200&auto=format&fit=crop' 
   },
   {
-    name: 'Gold (Calico)',
+    name: t('colors.gold.name'),
     hex: '#d4af37',
-    desc: 'Exclusive edition. Lots of attitude included.',
+    desc: t('colors.gold.desc'),
     image: 'https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?q=80&w=1200&auto=format&fit=crop'
   }
-];
+]);
 </script>
 
 <style scoped>

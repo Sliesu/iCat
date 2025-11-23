@@ -4,22 +4,22 @@
     <!-- Content -->
     <div class="relative z-20 px-4 w-full max-w-[1200px] mx-auto flex flex-col items-center">
       
-      <span class="text-amber-500 font-medium text-lg mb-4 opacity-0 animate-fade-in-up">New</span>
+      <span class="text-amber-500 font-medium text-lg mb-4 opacity-0 animate-fade-in-up">{{ t('hero.new') }}</span>
       
       <h1 class="text-6xl md:text-8xl font-semibold tracking-tighter text-white mb-2 opacity-0 animate-fade-in-delay-1">
-        iCat <span class="text-gray-400">Ultra</span>
+        iCat <span class="text-gray-400">{{ t('hero.title_suffix') }}</span>
       </h1>
 
       <p class="text-2xl md:text-3xl font-medium text-gray-400 mb-8 opacity-0 animate-fade-in-delay-2 tracking-tight">
-        Titanium-grade Fluff. Chaos Ready.
+        {{ t('hero.subtitle') }}
       </p>
 
       <div class="flex items-center gap-6 mb-12 opacity-0 animate-fade-in-delay-3">
         <button class="bg-[#0071e3] hover:bg-[#0077ed] text-white px-6 py-2 rounded-full font-normal transition-all">
-          Buy
+          {{ t('hero.buy') }}
         </button>
         <button class="text-[#2997ff] hover:underline flex items-center gap-1">
-          Learn more <span class="text-xs">›</span>
+          {{ t('hero.learn_more') }} <span class="text-xs">›</span>
         </button>
       </div>
 
@@ -31,7 +31,7 @@
         <div class="absolute bottom-0 w-[800px] h-[600px] bg-amber-900/20 opacity-50 blur-[120px]"></div>
         
         <img 
-           src="https://images.unsplash.com/photo-1513245543132-31f507417b26?q=80&w=1400&auto=format&fit=crop" 
+           src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1400&auto=format&fit=crop" 
            alt="iCat Ultra" 
            class="h-full w-auto object-contain mask-radial opacity-0 animate-fade-in-image"
          />
@@ -61,3 +61,8 @@
   to { opacity: 1; transform: scale(1); }
 }
 </style>
+
+<script setup>
+import { useI18n } from 'vue-i18n';
+const { t } = useI18n();
+</script>
