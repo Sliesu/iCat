@@ -16,7 +16,7 @@
       <div class="flex flex-col md:flex-row items-center gap-16 mb-32">
         <div class="w-full md:w-1/2">
            <img 
-             src="@/img/cat-eye.png" 
+             src="@/assets/img/cat1.png" 
              alt="Retina Eye" 
              class="rounded-3xl shadow-2xl w-full object-cover hover:scale-[1.02] transition-transform duration-700"
            />
