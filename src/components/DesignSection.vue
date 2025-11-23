@@ -16,7 +16,7 @@
       <div class="flex flex-col md:flex-row items-center gap-16 mb-32">
         <div class="w-full md:w-1/2">
            <img 
-             src="https://images.unsplash.com/photo-1495360019602-e001c2763753?q=80&w=1000&auto=format&fit=crop" 
+             src="https://images.unsplash.com/photo-1611267220589-66a7a5344dc7?q=80&w=1000&auto=format&fit=crop" 
              alt="Retina Eye" 
              class="rounded-3xl shadow-2xl w-full object-cover hover:scale-[1.02] transition-transform duration-700"
            />
@@ -33,7 +33,7 @@
       <!-- Feature 2: Tail (Full Width) -->
       <div class="relative rounded-3xl overflow-hidden h-[800px] w-full bg-black text-white mb-32 group">
          <img 
-           src="https://images.unsplash.com/photo-1511044568932-338cba0fb803?q=80&w=2000&auto=format&fit=crop" 
+           src="https://images.unsplash.com/photo-1501820488136-72669149e0d4?q=80&w=2000&auto=format&fit=crop" 
            alt="Fur Texture" 
            class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700 scale-105 group-hover:scale-100 transition-transform"
          />

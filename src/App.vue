@@ -5,7 +5,9 @@
     <main>
       <HeroSection />
       <DesignSection />
+      <CatOS />
       <ColorStudio />
+      <GallerySection />
       <BentoGrid />
       <TechSpecs />
     </main>
@@ -18,7 +20,9 @@
 import NavBar from './components/NavBar.vue';
 import HeroSection from './components/HeroSection.vue';
 import DesignSection from './components/DesignSection.vue';
+import CatOS from './components/CatOS.vue';
 import ColorStudio from './components/ColorStudio.vue';
+import GallerySection from './components/GallerySection.vue';
 import BentoGrid from './components/BentoGrid.vue';
 import TechSpecs from './components/TechSpecs.vue';
 import Footer from './components/Footer.vue';

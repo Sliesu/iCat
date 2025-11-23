@@ -81,5 +81,40 @@ export default {
     val_vocal_ultra: '杜比全景喵',
     val_vocal_ultra_desc: '空间音频',
     val_vocal_se: '立体声喵'
+  },
+  os: {
+    eyebrow: 'CatOS 18',
+    title: '智能，\n在每一次小憩中。',
+    desc: '全新的 CatOS 带来革命性的睡眠追踪功能。如果你的大腿空着，它会自动发送“坐下”的推送通知。',
+    widget_sleep: '睡眠目标',
+    widget_sleep_val: '22小时',
+    widget_food: '饭碗状态',
+    widget_food_val: '严重告急',
+    widget_zoomies: '跑酷倒计时',
+    widget_zoomies_val: '02:59 AM'
+  },
+  gallery: {
+    title: '用 iCat 拍摄。',
+    subtitle: '每一根胡须，都清晰可见。',
+    caption1: '肖像模式 • 摄影师：铲屎官 A',
+    caption2: '夜间模式 • 摄影师：受害者 B',
+    caption3: '微距摄影 • 摄影师：自动拍摄'
+  },
+  footer: {
+    sitemap: {
+      shop: '选购与了解',
+      shop_items: ['商店', 'Mac', 'iPad', 'iPhone', 'Watch', 'iCat'],
+      account: '账户',
+      account_items: ['管理你的 Apple ID', 'iCloud.com', '订单状态'],
+      entertainment: '娱乐',
+      entertainment_items: ['Apple One', 'Apple TV+', 'Apple Music', 'Apple Arcade'],
+      values: 'iCat 价值观',
+      values_items: ['环境', '隐私', '供应商责任']
+    },
+    copyright: 'Copyright © 2025 iCat Inc. 保留所有权利。',
+    privacy: '隐私政策',
+    terms: '使用条款',
+    sales: '销售政策',
+    legal: '法律信息'
   }
 }

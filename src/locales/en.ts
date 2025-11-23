@@ -81,5 +81,40 @@ export default {
     val_vocal_ultra: 'Dolby Atmeows',
     val_vocal_ultra_desc: 'Spatial Audio',
     val_vocal_se: 'Stereo Meow'
+  },
+  os: {
+    eyebrow: 'CatOS 18',
+    title: 'Intelligent.\nIn every nap.',
+    desc: 'The all-new CatOS brings revolutionary sleep tracking. If your lap is empty, it automatically sends a "Sit Down" notification.',
+    widget_sleep: 'Sleep Goal',
+    widget_sleep_val: '22h',
+    widget_food: 'Food Bowl',
+    widget_food_val: 'Critical',
+    widget_zoomies: 'Zoomies ETA',
+    widget_zoomies_val: '02:59 AM'
+  },
+  gallery: {
+    title: 'Shot on iCat.',
+    subtitle: 'Every whisker, in perfect detail.',
+    caption1: 'Portrait Mode • Photographer: Human A',
+    caption2: 'Night Mode • Photographer: Victim B',
+    caption3: 'Macro • Photographer: Auto'
+  },
+  footer: {
+    sitemap: {
+      shop: 'Shop and Learn',
+      shop_items: ['Store', 'Mac', 'iPad', 'iPhone', 'Watch', 'iCat'],
+      account: 'Account',
+      account_items: ['Manage Your Apple ID', 'iCloud.com', 'Order Status'],
+      entertainment: 'Entertainment',
+      entertainment_items: ['Apple One', 'Apple TV+', 'Apple Music', 'Apple Arcade'],
+      values: 'iCat Values',
+      values_items: ['Environment', 'Privacy', 'Supplier Responsibility']
+    },
+    copyright: 'Copyright © 2025 iCat Inc. All rights reserved.',
+    privacy: 'Privacy Policy',
+    terms: 'Terms of Use',
+    sales: 'Sales and Refunds',
+    legal: 'Legal'
   }
 }

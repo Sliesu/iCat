@@ -31,7 +31,7 @@
         <div class="absolute bottom-0 w-[800px] h-[600px] bg-amber-900/20 opacity-50 blur-[120px]"></div>
         
         <img 
-           src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1400&auto=format&fit=crop" 
+           src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?q=80&w=1400&auto=format&fit=crop" 
            alt="iCat Ultra" 
            class="h-full w-auto object-contain mask-radial opacity-0 animate-fade-in-image"
          />
