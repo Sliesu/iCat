@@ -6,6 +6,7 @@ import './style.css'
 import App from './App.vue'
 import en from './locales/en'
 import zh from './locales/zh'
+import router from './router'
 
 const i18n = createI18n({
   legacy: false,
@@ -19,4 +20,5 @@ const i18n = createI18n({
 
 const app = createApp(App);
 app.use(i18n);
+app.use(router);
 app.use(Antd).mount('#app');
